@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.conatiner {
+  width: 100%;
+  max-width: 1300px;
+
+  margin: 0 auto;
+}
+
+form {
+  margin: 0 auto;
+  margin-bottom: 40px;
+  width: 350px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+label {
+  display: block;
+  margin-bottom: 15px;
+}
+
+label p {
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  font-size: 17px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #43a047;
+}
+/* table css */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+thead {
+  background: #4caf50;
+  color: white;
+}
+
+th,
+td {
+  padding: 15px;
+  text-align: center;
+}
+
+tbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+tbody tr:hover {
+  background: #e8f5e9;
+  transition: 0.3s;
+}
+
+th {
+  font-size: 17px;
+}
+
+td {
+  font-size: 15px;
+  color: #333;
+}
+
+button {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+/* Edit button */
+td:nth-child(6) button {
+  background: #2196f3;
+}
+
+td:nth-child(6) button:hover {
+  background: #1976d2;
+}
+
+/* Delete button */
+td:nth-child(7) button {
+  background: #f44336;
+}
+
+td:nth-child(7) button:hover {
+  background: #d32f2f;
+}
+.password-wrap {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  padding: 10px;
+
+  input {
+    border: none;
+    border-radius: 6px;
+    padding: 0;
+  }
+  p {
+    cursor: pointer;
+  }
+}
